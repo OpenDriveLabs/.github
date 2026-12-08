@@ -1,0 +1,18 @@
+# OpenDriveLabs
+
+**Open-source, realistic, FPS-independent vehicle physics ecosystems for Roblox.**
+
+Built with strict Luau (--!strict, --!native), pure headless Lune test suites, Rojo, and modern Roblox APIs (Shapecast, UnreliableRemoteEvent + uffer, Input Action System, Audio API).
+
+## Repositories
+
+| Project | Focus | Status |
+|---|---|---|
+| [**OpenChassis**](https://github.com/OpenDriveLabs/OpenChassis) | Modern Simcade vehicle physics & plugin platform (4+ wheel vehicles) | 0.1.0-alpha.1 (Phase 0) |
+| **OpenMoto** *(Planned)* | Lean-angle & counter-steering motorcycle physics | Roadmap |
+
+## Engineering Standards
+- **100% English** across code, types, docs, and commits
+- **FPS-Invariant Physics** verified at 20 / 60 / 240 FPS in Lune
+- **Zero Duplicated Scripts** inside vehicle models
+- **MPL-2.0 Open-Source License**
